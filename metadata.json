@@ -1,0 +1,6 @@
+{
+  "name": "Prisoner's Journey",
+  "description": "An original 3D Tamil action-adventure set in 1990s monsoon Tamil Nadu. Drive and walk through six chapters to deliver life-saving medicine before sunrise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
